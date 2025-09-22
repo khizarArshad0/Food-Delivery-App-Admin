@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">PezziousAdmin</string>
+    <string-array name="item_types">
+        <item>Pizza</item>
+        <item>Burger</item>
+        <item>Pasta</item>
+        <item>Others</item>
+    </string-array>
+
+</resources>
